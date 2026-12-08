@@ -1,0 +1,11 @@
+{
+  "appId": "com.iharshkrs.daymark",
+  "appName": "Daymark",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#080910"
+  }
+}
